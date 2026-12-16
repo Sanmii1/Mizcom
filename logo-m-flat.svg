@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="M logo">
+  <path d="M105 405 V145
+           C105 116 125 96 154 96
+           H165
+           C188 96 204 106 221 128
+           L256 176
+           L291 128
+           C308 106 324 96 347 96
+           H358
+           C387 96 407 116 407 145
+           V405"
+        fill="none" stroke="#1769E0" stroke-width="68"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
