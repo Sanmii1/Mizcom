@@ -1,1 +1,2 @@
 # Mizcom
+Repositori ini merupakan sebuah projek yang melakukan rebranding salah satu website mitra UMKM yaitu mizcom atau mizan computer sebuah organisasi individu yang menyediakan jasa pembuatan website.
